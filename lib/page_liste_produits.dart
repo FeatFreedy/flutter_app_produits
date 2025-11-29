@@ -9,7 +9,7 @@ class ListProduits extends StatelessWidget {
       nom: "Ordinateur Portable", 
       description: "Laptop puissant pour travail et gaming.", 
       prix: 1200.0,
-      ), 
+    ), 
     Produit(
       nom: "Smartphone", 
       description: "Téléphone nouvelle génération avec triple caméra.", 
@@ -18,7 +18,7 @@ class ListProduits extends StatelessWidget {
       nom: "Casque Bluetooth", 
       description: "Casque sans fil avec réduction de bruit.", 
       prix: 150.0, 
-      ),
+    ),
   ];
   @override
   Widget build(BuildContext context) {
